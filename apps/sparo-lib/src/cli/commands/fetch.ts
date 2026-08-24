@@ -5,6 +5,7 @@ import { GitRemoteFetchConfigService } from '../../services/GitRemoteFetchConfig
 
 import type { Argv, ArgumentsCamelCase } from 'yargs';
 import type { GitRepoInfo } from 'git-repo-info';
+import type { SpawnSyncReturns } from 'child_process';
 import type { ICommand } from './base';
 import type { TerminalService } from '../../services/TerminalService';
 
@@ -73,7 +74,7 @@ export class FetchCommand implements ICommand<IFetchCommandOptions> {
 
     // When no remote is specified, by default the origin remote will be used,
     // unless there’s an upstream branch configured for the current branch.
-    remote = this._gitService.getBranchRemote(currentBranch) || 'origin';
+    remote ||= this._gitService.getBranchRemote(currentBranch) || 'origin';
 
     this._gitRemoteFetchConfigService.addRemoteBranchIfNotExists(remote, currentBranch);
     await this._gitRemoteFetchConfigService.pruneRemoteBranchesInGitConfigAsync(remote);
@@ -94,8 +95,13 @@ export class FetchCommand implements ICommand<IFetchCommandOptions> {
       }
     }
 
-    gitService.executeGitCommand({ args: fetchArgs });
+    const fetchProcess: SpawnSyncReturns<string> = gitService.executeGitCommand({ args: fetchArgs });
 
     restoreSingleBranchCallback?.();
+
+    if (fetchProcess.status !== 0) {
+      process.exitCode = fetchProcess.status || 1;
+      throw new Error(`"git fetch" operation failed`);
+    }
   };
 }

@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "comment": "Respect the selected remote and report failures from sparo fetch",
+      "type": "none",
+      "packageName": "sparo"
+    }
+  ],
+  "packageName": "sparo",
+  "email": "108231307+dajiaohuang@users.noreply.github.com"
+}
