@@ -50,7 +50,7 @@ Each subcommand has its own page in this documentation, except for the mirrored 
 | [git fetch](https://git-scm.com/docs/git-fetch) | Download objects and refs from another repository |
 | [git format-patch](https://git-scm.com/docs/git-format-patch) | Prepare patches for e-mail submission |
 | [git gc](https://git-scm.com/docs/git-gc) | Cleanup unnecessary files and optimize the local repository |
-| [git gitk](https://git-scm.com/docs/git-gitk) | The Git repository browser |
+| [gitk](https://git-scm.com/docs/gitk) | The Git repository browser |
 | [git grep](https://git-scm.com/docs/git-grep) | Print lines matching a pattern |
 | [git gui](https://git-scm.com/docs/git-gui) | A portable graphical interface to Git |
 | [git init](https://git-scm.com/docs/git-init) | Create an empty Git repository or reinitialize an existing one |

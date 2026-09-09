@@ -50,7 +50,7 @@ Sparo 有四种类型的子命令：
 | [git fetch](https://git-scm.com/docs/git-fetch) | 从另一个仓库下载对象和引用 |
 | [git format-patch](https://git-scm.com/docs/git-format-patch) | 为电子邮件提交准备补丁 |
 | [git gc](https://git-scm.com/docs/git-gc) | 清理不必要的文件并优化本地仓库 |
-| [git gitk](https://git-scm.com/docs/git-gitk) | Git 仓库浏览器 |
+| [gitk](https://git-scm.com/docs/gitk) | Git 仓库浏览器 |
 | [git grep](https://git-scm.com/docs/git-grep) | 打印匹配模式的行 |
 | [git gui](https://git-scm.com/docs/git-gui) | Git 的可移植图形界面 |
 | [git init](https://git-scm.com/docs/git-init) | 创建一个空的 Git 仓库或重新初始化现有的仓库 |

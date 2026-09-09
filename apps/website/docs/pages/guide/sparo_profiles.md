@@ -89,7 +89,7 @@ sparo checkout --add-profile team-c
 How to checkout no profile at all? That is, how to return to the initial state of a clean `sparo clone` that only includes the [skeleton](../reference/skeleton_folders.md) folders?  The answer is to use the `--no-profile` parameter:
 
 ```shell
-# NOT IMPLEMENTED YET - check out just the skeleton folders
+# Check out just the skeleton folders
 # without applying any profiles
 sparo checkout --no-profile
 ```
