@@ -233,8 +233,8 @@ export async function updateOrCompareOutputs({
     if (!production) {
       await Async.forEachAsync(
         outFolderPathsSet,
-        async (outFolderPath) => {
-          await FileSystem.deleteFileAsync(`${outFolderPath}/${outFolderPath}`);
+        async (relativeFilePath) => {
+          await FileSystem.deleteFileAsync(outFolderPath + relativeFilePath);
         },
         { concurrency: 10 }
       );
