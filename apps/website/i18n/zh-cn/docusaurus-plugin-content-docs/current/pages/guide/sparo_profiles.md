@@ -88,7 +88,7 @@ sparo checkout --add-profile team-c
 如何完全不检出任何配置文件？也就是说，如何返回到仅包含[骨架](../reference/skeleton_folders.md)文件夹的干净 `sparo clone` 的初始状态？答案是使用 `--no-profile` 参数：
 
 ```shell
-# 尚未实现 - 仅检出骨架文件夹
+# 仅检出骨架文件夹
 # 而不应用任何配置文件
 sparo checkout --no-profile
 ```
