@@ -25,7 +25,7 @@ export class PullCommand implements ICommand<IPullCommandOptions> {
 
   public builder = (yargs: Argv<{}>): void => {
     /**
-     * sparo pull [repository] [refsepc...] [--profile <profile_name> | --no-profile]
+     * sparo pull [repository] [refspec...] [--profile <profile_name> | --no-profile]
      *
      * sparo pull origin
      *
@@ -88,7 +88,7 @@ export class PullCommand implements ICommand<IPullCommandOptions> {
       })
       .parserConfiguration({ 'unknown-options-as-args': true })
       .usage(
-        '$0 pull [options] [repository] [refsepc...] [--profile <profile_name> | --no-profile]' +
+        '$0 pull [options] [repository] [refspec...] [--profile <profile_name> | --no-profile]' +
           '\n\n' +
           this.description
       );
