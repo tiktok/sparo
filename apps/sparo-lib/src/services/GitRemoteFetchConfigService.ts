@@ -111,7 +111,7 @@ export class GitRemoteFetchConfigService {
   };
 
   /**
-   * Sparo uses single branch mode as default. This function switch to all branch mode from single branch mode.
+   * Sparo uses single branch mode as default. This function switches to all branch mode from single branch mode.
    * And, it returns a callback function to go back to single branch mode with previous git configuration.
    * It's used in "sparo fetch --all" command
    */
